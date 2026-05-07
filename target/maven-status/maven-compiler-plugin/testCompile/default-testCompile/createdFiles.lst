@@ -1,0 +1,5 @@
+com\nykaaman\objectRepository\Categories_Locators.class
+com\nykaaman\stepdefinition\Categories.class
+com\nykaaman\stepdefinition\Hooks.class
+com\nykaaman\commonfunction\CommonAction.class
+com\nykaaman\stepdefinition\TestRunner.class
